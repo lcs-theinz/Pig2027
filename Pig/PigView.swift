@@ -358,7 +358,7 @@ struct PigView: View {
             // Any other roll is added to the turn total.
             turnTotal += roll
             // TRY: Change this message.
-            message = "You rolled a \(roll). Roll again, or hold?"
+            message = "You rolled a \(roll). Do you dare to roll again, or to hold?"
         }
         withAnimation(.easeInOut(duration: 0.4)){
             diceRotation += 360
